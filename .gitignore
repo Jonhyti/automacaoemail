@@ -1,0 +1,6 @@
+*
+!.gitignore
+!README.md
+!Instalador/
+Instalador/*
+!Instalador/SetupSistemaAutomaticoEmail.exe
